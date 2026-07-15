@@ -1,0 +1,32 @@
+Initialize this repository as my one-year postgraduate preparation and long-term computational-science knowledge base.
+
+Act as the Learning Architect and manager defined in AGENTS.md.
+
+Do not begin teaching a mathematical topic yet.
+
+First:
+1. inspect the repository structure and all project instructions;
+2. audit the proposed taxonomy against the official entrance-exam syllabus that I provide;
+3. create a complete topic inventory mapping every syllabus item to a folder and future document;
+4. identify missing prerequisite areas and unnecessary duplication;
+5. create a diagnostic assessment plan;
+6. draft a realistic 52-week roadmap with review and buffer weeks;
+7. define completion rubrics for theory, problem solving, implementation, and oral examination;
+8. create a lightweight workflow that avoids spawning all subagents by default;
+9. delegate independent audits to source_researcher and mathematical_critic, wait for both, and reconcile their findings;
+10. write durable results into the repository.
+
+Constraints:
+- Ordinary Markdown only.
+- No Obsidian-specific syntax.
+- Do not initialize Git.
+- Do not install dependencies.
+- Do not fabricate sources.
+- Do not mark any topic as learned.
+- Prefer a sustainable system over an overengineered autonomous swarm.
+
+At the end, summarize:
+- files created or changed;
+- architectural decisions;
+- unresolved questions;
+- the exact next command or prompt I should give.
