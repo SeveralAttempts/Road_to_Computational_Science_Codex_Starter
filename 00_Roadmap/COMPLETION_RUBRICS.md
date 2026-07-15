@@ -62,3 +62,35 @@ A topic is oral-exam-complete when the learner can:
 | Consolidating | Mixed review, corrected misconceptions, oral answer draft. |
 | Exam-ready | Passed written and oral rubric under timed or examiner-style conditions. |
 | Research-ready | Exam-ready plus source map, reproducible experiment, and realistic research-context note. |
+
+## Block-specific readiness
+
+### Numerical methods
+
+Numerical-method readiness requires:
+
+- local truncation error, global error, roundoff error, residual error, forward error, and backward error to be distinguished when relevant;
+- consistency, stability, and convergence hypotheses to be stated for difference schemes;
+- conditioning examples for linear systems and approximation problems;
+- at least one failure or boundary case for each major method family;
+- oral ability to explain why an algorithm converges or why the theorem does not apply.
+
+### Mathematical modeling
+
+Mathematical-modeling readiness requires:
+
+- variables, parameters, domains, units, and assumptions;
+- model class: algebraic, ODE, PDE, optimization, stochastic, automata, Markov, or game model as applicable;
+- dimensional or scale consistency;
+- validation plan: data, limiting cases, qualitative behavior, or sensitivity;
+- interpretation of results and known model limitations.
+
+### Computer software
+
+Computer-software readiness requires:
+
+- conceptual answers for OS processes, interrupts, compilers, interpreters, linking/loading, OOP, parallel programming, databases, and verification;
+- complexity and data-structure awareness when algorithms or systems are discussed;
+- distinction between source code, object code, executable, runtime, interface, and database representation;
+- ability to discuss testing, debugging, and verification beyond "try examples";
+- language-neutral explanations, with implementation examples used only when helpful.

@@ -4,37 +4,31 @@ Initialization date: 2026-07-15.
 
 ## Syllabus status
 
-The official entrance-exam syllabus is not present in the repository at initialization time.
+The official entrance-exam syllabus was provided by the user on 2026-07-15 and is now stored in `07_Sources/OFFICIAL_SYLLABUS.md`.
 
-The current repository contains only a high-level starter taxonomy:
+The controlling exam blocks are:
 
-- linear algebra;
-- mathematical analysis;
-- ODE;
-- discrete mathematics;
-- algorithms and systems;
-- numerical methods;
-- optimization;
-- formal languages, compilers, and automata;
-- C# implementation practice;
-- research orientation.
+- I. Численные методы;
+- II. Дискретная математика и математическое моделирование;
+- III. Математическое обеспечение ЭВМ;
+- special-discipline referat requirements.
 
-Because the official syllabus is absent, this audit cannot claim complete syllabus coverage. The inventory in `TOPIC_INVENTORY.md` is therefore provisional. It maps the visible starter taxonomy to folders and future documents, and it reserves a field for exact syllabus-item identifiers once the official document is provided.
+`SYLLABUS_MAP.md` now maps every provided exam item to a repository topic and future document. External verification of the public admissions source has not yet been performed.
 
 ## What can be audited now
 
-- The starter taxonomy is appropriate for computational-science preparation.
-- The main dependency families are plausible: analysis and linear algebra before numerical methods; Hilbert-space ideas before approximation and FEM; graph theory before combinatorial optimization; convex analysis before KKT and penalty methods; automata and formal languages before compiler foundations.
-- The current repository avoids premature topic completion and supports gradual growth.
-- The agent roles are well separated: source verification, mathematical criticism, teaching, examination, implementation, and research mentoring.
+- Exact provided syllabus items are represented in `SYLLABUS_MAP.md`.
+- The previous generic taxonomy has been corrected: PDE schemes, optimal control, minimax, dynamic programming, expert systems, multimedia/hypermedia, and DBMS are now explicit.
+- Mathematical modeling and computer software are now first-class ownership areas rather than late integration themes.
+- The 52-week plan is interleaved and gated rather than a long sequence of isolated blocks.
+- University-provided literature is recorded in `SOURCE_REGISTRY.md` with `Provided bibliography` status.
 
 ## What cannot be audited yet
 
-- Exact coverage of entrance-exam items.
-- Whether probability, statistics, PDE, functional analysis, or mathematical modeling are mandatory rather than optional.
-- Whether programming-language requirements are specifically C#, general algorithms, systems programming, or scientific-computing practice.
-- Required depth of proofs versus applied problem solving.
-- Required source editions, official textbooks, or department-specific notation.
+- Whether the pasted syllabus exactly matches the current public admissions page.
+- Actual exam depth, frequency, and style without past or sample questions.
+- Whether the listed literature editions and URLs are currently accessible.
+- Which referat topics are strategically strongest for the target admissions committee.
 
 ## Missing prerequisite areas to make explicit
 
@@ -47,6 +41,8 @@ Because the official syllabus is absent, this audit cannot claim complete syllab
 - Norms, inner products, condition numbers, and error propagation.
 - Basic probability and statistics if the exam or later research work includes stochastic models, Monte Carlo, data analysis, or uncertainty.
 - PDE and variational formulations if FEM is in scope.
+- Dimensional analysis, assumptions, validation, and sensitivity for mathematical modeling.
+- OS, compilers, linking/loading, databases, OOP, parallel programming, and software-engineering vocabulary for block III.
 - Floating-point arithmetic and reproducible numerical experiments.
 - Basic software engineering for numerical work: tests, reference cases, documentation, and versioned experiments.
 
@@ -57,18 +53,22 @@ Because the official syllabus is absent, this audit cannot claim complete syllab
 - ODE theory may duplicate numerical ODE methods unless theory covers existence, uniqueness, qualitative behavior, and stability concepts while numerics covers discretization and error.
 - Discrete mathematics may duplicate algorithms unless discrete math covers structures and proof while algorithms covers procedures, complexity, and data structures.
 - Formal languages may duplicate compiler material unless automata/grammar theory is separated from parsing, semantic analysis, and implementation.
+- Mathematical modeling may be swallowed by numerical methods unless model formulation, assumptions, dimensions, validation, and interpretation remain explicit.
+- C# implementation practice may distract from block III unless it is kept as a practice vehicle rather than the official target.
 
 ## Audit decisions
 
-- Keep the taxonomy broad but not exhaustive until the official syllabus is provided.
+- Treat `SYLLABUS_MAP.md` as the controlling scope file.
 - Use topic folders as durable anchors, but create full topic files only when study begins.
 - Maintain `TOPIC_INVENTORY.md` as the central mapping layer between syllabus items, folders, and future documents.
 - Maintain sources separately from topic notes to prevent unverified bibliography from spreading through the knowledge base.
+- Keep the plan interleaved across the three official blocks.
 
 ## Unresolved questions
 
-- What is the exact official entrance-exam syllabus?
-- Which institution, program, and year does the syllabus correspond to?
-- Is the exam written, oral, computational, or mixed?
-- Are there mandatory programming languages or software tools?
-- Are probability, PDE, FEM, mathematical physics, or machine learning included?
+- Does the pasted syllabus match the current public admissions page?
+- Which institution/program year and exam format should be recorded as metadata?
+- Are there past or sample exam questions?
+- Are any programming languages or software tools mandatory in practice?
+- How much detail is expected for older/broader block III topics such as expert systems, hypermedia, and CASE technology?
+- What referat direction best supports both admissions and long-term research preparation?

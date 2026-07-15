@@ -6,7 +6,8 @@ This file is the authoritative year plan. The Learning Architect may revise sequ
 
 Initialization date: 2026-07-15.
 
-Current status: architecture initialized, learning not started.
+Current status: official syllabus integrated, learning not started.
+Architecture status: Learning Unit, state, knowledge graph, and recovery layers added on 2026-07-15.
 
 ## Phases
 
@@ -18,14 +19,16 @@ Current status: architecture initialized, learning not started.
 
 ## Initial milestone rule
 
-Before detailed scheduling, complete a diagnostic pass over:
+Before topic teaching, complete a diagnostic pass over:
 - linear algebra;
 - mathematical analysis;
 - ODE;
 - discrete mathematics;
 - algorithms and systems.
+- mathematical modeling;
+- computer software concepts.
 
-Then convert the result into a 52-week plan with buffer weeks and spaced review.
+Then revise the first 8 weeks of the interleaved 52-week plan if needed.
 
 ## Authoritative companion files
 
@@ -36,10 +39,22 @@ Then convert the result into a 52-week plan with buffer weeks and spaced review.
 - `COMPLETION_RUBRICS.md`: standards for theory, problem solving, implementation, and oral examination.
 - `WORKFLOW.md`: lightweight agent and study workflow.
 - `SOURCE_REGISTRY.md`: verified-source workflow and source categories.
+- `Current_State.md`: portable current state.
+- `Current_Focus.md`: active Learning Unit and scope.
+- `Next_Action.md`: exact continuation task.
+- `Recovery_State.md`: recovery anchor for new machines or new Codex threads.
+- `Learning_Profile.md`: diagnostic profile and teaching recommendations.
+- `Learning_History.md`: chronological record of significant decisions.
+- `Study_Log.md`: session index.
+- `Learning_Unit_Index.md`: global Learning Unit index.
+- `Knowledge_Graph.md`: concept graph, separate from dependency sequencing.
+- `Concept_Index.md`: concept lookup index.
 
 ## Governance rules
 
 - Do not mark any topic learned during initialization.
 - Do not treat the provisional taxonomy as official syllabus coverage.
 - Every topic file must keep prerequisites, assumptions, open questions, and completion evidence explicit.
-- When the official entrance-exam syllabus is provided, update `TAXONOMY_AUDIT.md` first, then revise `TOPIC_INVENTORY.md`, `DEPENDENCY_MAP.md`, and `52_WEEK_ROADMAP.md`.
+- When the official entrance-exam syllabus or exam evidence changes, update `SYLLABUS_MAP.md` first, then revise `TAXONOMY_AUDIT.md`, `TOPIC_INVENTORY.md`, `DEPENDENCY_MAP.md`, and `52_WEEK_ROADMAP.md`.
+- Every substantive learning session must be closed by updating durable state files and a session file.
+- Do not rely on chat history for current focus, next action, completion evidence, or mastery level.

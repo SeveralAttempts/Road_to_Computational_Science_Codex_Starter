@@ -29,6 +29,8 @@ Run the diagnostic before selecting the first main study topic. Recommended dura
 | Discrete mathematics | Induction, counting, graph paths/trees/connectivity, simple recurrences. | Explain invariant and graph connectivity. | Implement BFS/DFS only if algorithms are a known strength. | Proof and complexity clarity. |
 | Algorithms and systems | Analyze sorting/searching, recursion, asymptotic complexity, memory model basics. | Explain Big-O with upper-bound quantifiers. | Write or review a small tested algorithm in C#. | Complexity and test discipline. |
 | Numerical intuition | Floating-point examples, cancellation, conditioning, convergence order from data. | Explain local/global error and conditioning/stability difference. | Compare naive and stable formulas for one example. | Ability to detect numerical failure modes. |
+| Mathematical modeling | Given a real process, define variables, parameters, assumptions, equations or relations, units, limiting cases, and validation data. | Explain what the model includes, excludes, and how it could fail. | Optional: sketch a minimal simulation only after the model is clear. | Model formulation, dimensional consistency, validation thinking. |
+| Computer software concepts | Explain process states, compiler/interpreter distinction, OOP class/object/inheritance, database models, and testing basics. | Compare system components without relying on one programming language. | Optional: small examples only as vocabulary anchors. | Conceptual readiness for official block III. |
 
 ## Scoring rubric
 
@@ -47,6 +49,8 @@ Use 0 to 3 for each area.
 - Numerics-ready with caution: foundations mostly 2 or 3, but floating-point or conditioning below 2.
 - CS repair needed: algorithms, discrete math, or programming below 2.
 - Exam-form repair needed: written work acceptable but oral definitions and hypotheses weak.
+- Modeling repair needed: cannot define variables, assumptions, dimensions, validation evidence, or limiting cases.
+- Software-concepts repair needed: cannot explain OS/language/OOP/database/testing concepts at a conceptual exam level.
 
 ## Do not do during diagnostics
 

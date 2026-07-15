@@ -1,5 +1,7 @@
-# Sessions
+# Legacy sessions folder
 
-Purpose: store dated study-session logs created from `09_Templates/SESSION_TEMPLATE.md`.
+This folder is retained for compatibility with the initial repository layout.
 
-Session logs should capture mistakes and durable conclusions, not just time spent.
+Active session records now belong in `10_Sessions/` and must use `09_Templates/SESSION_CLOSING_TEMPLATE.md`.
+
+Do not add new session files here unless the architecture is revised again.
